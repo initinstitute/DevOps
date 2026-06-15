@@ -20,7 +20,7 @@
     header{
         background:#003366;
         color:white;
-        padding:20px;
+        padding:30px;
         text-align:center;
     }
 
@@ -33,7 +33,7 @@
     nav a{
         color:white;
         text-decoration:none;
-        margin:0 15px;
+        margin:0 12px;
         font-weight:bold;
     }
 
@@ -51,7 +51,7 @@
     }
 
     .hero h1{
-        font-size:50px;
+        font-size:60px;
     }
 
     .hero p{
