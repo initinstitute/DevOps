@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC Engineering College</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+    }
+
+    header{
+        background:#003366;
+        color:white;
+        padding:20px;
+        text-align:center;
+    }
+
+    nav{
+        background:#00509e;
+        padding:15px;
+        text-align:center;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    .hero{
+        background:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80');
+        background-size:cover;
+        background-position:center;
+        height:400px;
+        color:white;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-shadow:2px 2px 5px black;
+    }
+
+    .hero h1{
+        font-size:50px;
+    }
+
+    .hero p{
+        font-size:22px;
+        margin-top:10px;
+    }
+
+    section{
+        padding:50px;
+        text-align:center;
+    }
+
+    h2{
+        color:#003366;
+        margin-bottom:20px;
+    }
+
+    .courses{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:20px;
+    }
+
+    .card{
+        background:white;
+        padding:20px;
+        width:250px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .card h3{
+        color:#00509e;
+        margin-bottom:10px;
+    }
+
+    .facilities{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .facility{
+        background:white;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+
+    footer{
+        background:#003366;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:30px;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:20px;
+        background:#ff9800;
+        color:white;
+        padding:12px 25px;
+        text-decoration:none;
+        border-radius:5px;
+        font-weight:bold;
+    }
+
+    .btn:hover{
+        background:#e68900;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>ABC Engineering College</h1>
+    <p>Empowering Future Engineers</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Welcome to ABC Engineering College</h1>
+    <p>Excellence in Engineering Education Since 2000</p>
+    <a href="#courses" class="btn">Explore Courses</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        ABC Engineering College is one of the leading institutions dedicated to
+        providing quality education in Engineering and Technology. We focus on
+        innovation, research, and industry-oriented learning.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="courses">
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Learn Programming, AI, Data Science, and Software Development.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mechanical Engineering</h3>
+            <p>Design, Manufacturing, and Industrial Engineering Concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Civil Engineering</h3>
+            <p>Infrastructure Development and Construction Technology.</p>
+        </div>
+
+        <div class="card">
+            <h3>Electronics & Communication</h3>
+            <p>Communication Systems, Embedded Systems, and IoT.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="facilities">
+    <h2>Campus Facilities</h2>
+
+    <div class="facilities">
+
+        <div class="facility">
+            <h3>📚 Library</h3>
+            <p>Thousands of books, journals, and digital resources.</p>
+        </div>
+
+        <div class="facility">
+            <h3>💻 Computer Labs</h3>
+            <p>Modern systems with high-speed internet access.</p>
+        </div>
+
+        <div class="facility">
+            <h3>🏏 Sports Complex</h3>
+            <p>Indoor and outdoor sports facilities for students.</p>
+        </div>
+
+        <div class="facility">
+            <h3>🏢 Hostel</h3>
+            <p>Comfortable accommodation with modern amenities.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> ABC Engineering College, Hyderabad, Telangana</p>
+    <p><strong>Email:</strong> info@abcengineeringcollege.edu</p>
+    <p><strong>Phone:</strong> +91 9876543210</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 ABC Engineering College. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
